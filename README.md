@@ -4,6 +4,8 @@
 
 **웹에서 바로 사용하기: https://ssak-ssak-e.github.io/pdf-splitter/**
 
+만든이: 싹싹(@ssak_ssak_e)
+
 ## 주요 기능
 - PDF 미리보기와 클릭 확대
 - 직접 선택: 미리보기에서 '여기서 나누기'로 분할 위치 지정
